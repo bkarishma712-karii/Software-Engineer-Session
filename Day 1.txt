@@ -53,8 +53,12 @@ SAME THING BUT EXPLAINED MORE
   -git config user.email /git config user.email "abc@gmail.com" (to check who change/ to add email )
   -git config user.name /git config user.name "Naruto" (to check name / to add name)
   -git config user.name or email --global " Naruto" ( to add global name and email )
-  - git commit -m  (to add comment)
 
+
+  - git commit -m  (to add comment)
+  -git add --all : Staging changes for commit
+  -git commit - "Short which describes the chamge"
+   
 
 
 
