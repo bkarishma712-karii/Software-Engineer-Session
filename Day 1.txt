@@ -38,14 +38,17 @@ git config user.name  --global "Karishma Bhatt"
  - download the git and install
 
 how to initlized folder/file inside that folder in git
- -
 
-SAME THING BUT EXPLAINED MORE
+
+ 
+
+SAME THING BUT EXPLAINED MORE 
+  
+  -GIT
  
 -IMP CMD ON GIT(use cmd or terminal or powershell or git bash)
   -git init (We initialize a folder as gift repository)
-  -git status  (check status)
-  -git add. (to track)
+  
   -git config - WHO part
               -git config user.email
               -git config user.name
@@ -53,19 +56,22 @@ SAME THING BUT EXPLAINED MORE
   -git config user.email /git config user.email "abc@gmail.com" (to check who change/ to add email )
   -git config user.name /git config user.name "Naruto" (to check name / to add name)
   -git config user.name or email --global " Naruto" ( to add global name and email )
+  -git status  (check status)
+  -git add. (to track)
 
 
   - git commit -m  (to add comment)
   -git add --all : Staging changes for commit
-  -git commit - "Short which describes the chamge"
-   
+  -git commit - "Short which describes the change"
+    
 
 
+  -Class work
+      -Add files fwu.txt, fwu.png to the repo
+      -Commit both file individually
+      -In same repo, add new folder "My C Lab", add all C programs that you have so far in this folder
 
 
-- Git Hub
-- Web Basics
-- Static Site
 
 
 
