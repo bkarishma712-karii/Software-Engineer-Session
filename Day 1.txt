@@ -1,0 +1,70 @@
+
+-Source/Version Control
+   -Change - What , Who, When
+   - Svn , TFS, Git
+-GitHub
+-Web Basics
+-Static Site
+
+
+
+*Process
+   git init
+git status 
+git add .
+git status
+git config user.email bkarishma712@gmail.com
+git config user.name "Karishma Bhatt"
+git commit -m "Add day1.txt file to git"
+
+
+
+For globally
+git config user.name  --global "Karishma Bhatt"
+
+
+
+
+
+
+ Source/Version Control
+    - Change - What, Who, When
+    - Svn (almost zero use), 
+      TFS (almost zero use), 
+      Git (Very populer in this time), 
+ #how  to download Git
+ -go to the browser
+ -search "git for window" and click it first website
+ - download the git and install
+
+how to initlized folder/file inside that folder in git
+ -
+
+SAME THING BUT EXPLAINED MORE
+ 
+-IMP CMD ON GIT(use cmd or terminal or powershell or git bash)
+  -git init (We initialize a folder as gift repository)
+  -git status  (check status)
+  -git add. (to track)
+  -git config - WHO part
+              -git config user.email
+              -git config user.name
+              -Any change(file add, delete,text content chamge)in that folder(git repo)
+  -git config user.email /git config user.email "abc@gmail.com" (to check who change/ to add email )
+  -git config user.name /git config user.name "Naruto" (to check name / to add name)
+  -git config user.name or email --global " Naruto" ( to add global name and email )
+  - git commit -m  (to add comment)
+
+
+
+
+
+- Git Hub
+- Web Basics
+- Static Site
+
+
+
+  
+
+  
